@@ -1,4 +1,4 @@
-# canvas-downloader (Georgia Tech)
+# canvas-downloader (Georgia Tech) (Created entirely using Claude Code)
 
 Saves **everything** from all your current and past Canvas courses on
 `gatech.instructure.com` to your computer: files, slides, pages, assignments with your
