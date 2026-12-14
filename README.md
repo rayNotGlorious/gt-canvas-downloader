@@ -20,7 +20,7 @@ You need **Python 3.10 or newer** and **git**. Works on Linux, macOS, Windows (v
 and natively on Windows.
 
 ```bash
-git clone https://github.com/<your-fork>/canvas-downloader.git
+git clone https://github.com/rayNotGlorious/canvas-downloader.git
 cd canvas-downloader
 ./setup.sh                 # creates .venv, installs everything (including the PDF browser)
 source .venv/bin/activate
