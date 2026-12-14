@@ -1,0 +1,7 @@
+# Same as the dependencies in pyproject.toml (for `pip install -r requirements.txt`).
+requests>=2.31
+beautifulsoup4>=4.12
+playwright>=1.45
+pypdf>=4.0
+tqdm>=4.66
+yt-dlp>=2024.1.0

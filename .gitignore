@@ -1,0 +1,25 @@
+# Your downloaded archive and credentials: never commit these.
+CanvasArchive/
+.env
+*.session.json
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Partial downloads and temp files
+*.part
+*.part.key
+*.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
